@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "IOT_DB"
 database_name = "magnus-db"
-database_id = "YOUR_D1_DATABASE_ID_HERE"
+database_id = "644985a5-3757-4256-bcb0-5351d8fb88c8"
 
 [vars]
 GITHUB_REPO = "eror-wgd/Magns4"
